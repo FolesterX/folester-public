@@ -1,7 +1,7 @@
 # Folester API Client
 
-A dependency-free JavaScript client for reading public Frames data and making
-explicit requests to a Folester-compatible API. It is a client package, not the
+A JavaScript client with no dependencies for reading public Frames data and
+making requests to the Folester API. It is a client package, not the
 Folester production application or its backend.
 
 ## Scope
@@ -12,9 +12,9 @@ trading, wallet authentication, Markets execution and risk rules, points,
 rewards, airdrop registration, NFT custody, and production infrastructure stay
 in the private service.
 
-The production API currently uses same-origin routes and wallet session
-cookies. Cross-origin use requires an API deployment that explicitly supports
-the caller's origin and session policy. This package does not bypass that
+The production API currently uses routes on the Folester site and wallet
+session cookies. Use from another site requires explicit service support for
+that origin and its session policy. This package does not bypass that
 requirement and does not sign transactions or verify identity.
 
 ## Install
@@ -54,14 +54,13 @@ code or `.env` files committed to source control.
 
 ## License and notices
 
-Original files in this release candidate are offered under Apache-2.0. See
-[`LICENSE`](./LICENSE) and [`NOTICE`](./NOTICE). Folester marks, third-party
-marks, and production media are not included or licensed by this package.
+Original files in this release are offered under Apache-2.0. See
+[`LICENSE`](./LICENSE) and [`NOTICE`](./NOTICE). The Folester name, other
+trademarks, and production media are not included or licensed by this package.
 Before publication, the copyright owner should confirm ownership and approve
 the named copyright holder in the license notice.
 
 ## Project status
 
-This is a local release candidate. It has not been published to GitHub and is
-not an official production SDK until the owner approves publication and the
-API compatibility and licensing review is complete.
+This public package is not an official production SDK. Confirm API
+compatibility and licensing before using it in production.

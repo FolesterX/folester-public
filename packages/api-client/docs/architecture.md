@@ -8,7 +8,7 @@ FolesterClient (this repository)
   URL construction, fetch, HTTP/error handling
         |
         v
-Folester-compatible API (separately operated)
+Folester API (operated separately)
   wallet session, authoritative data, business rules, persistence
 ```
 
@@ -17,14 +17,14 @@ and return parsed server responses. It does not cache or alter balances, create
 orders, sign wallet messages, verify payment, or calculate awards.
 
 The current application is a Next.js App Router application coupled to private
-server routes and storage. Its production deployment uses Oracle-hosted Node.js
+server routes and storage. Its production deployment uses Node.js hosted on Oracle
 and SQLite, with Cloudflare services also present in the repository. That
 application is deliberately not copied into this package. In particular,
 database migrations, server modules, private operational scripts, deployment
 configuration, secrets, and production data are excluded.
 
-The live service's browser flows use same-origin HTTP-only wallet sessions.
-The public client cannot assume arbitrary cross-origin access. A separately
+The live service's browser flows use same site HTTP-only wallet sessions.
+The public client cannot assume access from another site's origin. A separately
 hosted caller needs the service operator to explicitly support its origin,
 credentials, CSRF protections, and rate limits. This package does not alter
 those settings.
@@ -36,5 +36,5 @@ those settings.
 - Account-scoped reads may require the caller's existing authenticated session.
 - Mutating requests require server authorization and validation. The generic
   request helper does not imply permission to use a route.
-- Testnet balances and records are server-managed application data. This SDK
+- Testnet balances and records are kept by the server. This SDK
   does not represent them as Solana token balances.

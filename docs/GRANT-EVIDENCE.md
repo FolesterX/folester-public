@@ -9,10 +9,10 @@ and consistent with the grant program's rules.
 - Product areas and status boundaries: [`PRODUCT.md`](PRODUCT.md),
   [`FRAMES.md`](FRAMES.md), and [`MARKETS.md`](MARKETS.md).
 - System boundaries and Solana role: [`ARCHITECTURE.md`](ARCHITECTURE.md).
-- Project-level funding narrative: [`GRANT-APPLICATION.md`](GRANT-APPLICATION.md).
-- Independently testable public client with examples and mock-based tests:
+- Project funding narrative: [`GRANT-APPLICATION.md`](GRANT-APPLICATION.md).
+- Public client with examples and tests using mocked responses:
   [`../packages/api-client/`](../packages/api-client/).
-- License, contribution process, and security-reporting guidance at the
+- License, contribution process, and security guidance at the
   repository root.
 
 These materials explain the project and public client. They do not prove
@@ -24,13 +24,13 @@ independent security audit.
 | Claim in an application | Appropriate evidence | Publication notes |
 | --- | --- | --- |
 | Product is currently available | Dated walkthrough, route list, and tested browser/device | Remove personal data and expired campaign states |
-| Users are participating | Aggregated counts with definitions, time window, and query method | Never publish wallet-linked rows or identifying analytics |
-| Market data is working | Dated quote and outage/recovery observations | Do not expose provider keys or paid-plan headers |
+| Users are participating | Aggregated counts with definitions, time window, and query method | Never publish wallet data or identifying analytics |
+| Market data is working | Dated quote and outage or recovery observations | Do not expose provider keys or subscription headers |
 | Simulated trading is correct | Reproducible scenario report covering fees, PnL, margin, liquidation, and TP/SL | Describe limitations and tests not run |
 | Solana flows work | Public Devnet transaction references or a redacted verification report | State exactly what each transaction represents |
 | A milestone is complete | Release, demo, test report, or linked public artifact | Separate shipped work from planned work |
 | Team can deliver | Public biographies and named milestone owners | Obtain consent before publishing personal information |
-| Budget is reasonable | Itemized cost table, assumptions, and requested period | Match the program's eligible-cost rules |
+| Budget is reasonable | Itemized cost table, assumptions, and requested period | Match the program's eligible cost rules |
 
 ## Metrics recording template
 
@@ -51,7 +51,7 @@ Do not publish an unlabeled “total users,” “volume,” “transactions,”
 
 - Remove API keys, private keys, seed phrases, tokens, cookies, signed URLs,
   and authentication headers.
-- Remove wallet-linked user exports, support conversations, and admin data.
+- Remove user exports tied to wallets, support conversations, and admin data.
 - Inspect screenshots and video frame by frame for browser tabs, addresses,
   account identifiers, and internal controls.
 - Verify any partner, exchange, grant, token allocation, or launch claim with

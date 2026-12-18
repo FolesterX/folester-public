@@ -11,18 +11,18 @@
 ## NFT lifecycle
 
 The product design uses one unique NFT record associated with each Frame. A
-new collectible is offered in a 24-hour initial bidding period. Following that
-period, the NFT marketplace supports listings, bids, and secondary-market
-actions. The product also has a time-limited NFT bounty campaign whose award
-and eligible-item rules are controlled by the service and shown in the live
-interface.
+new collectible is offered in an initial bidding period lasting 24 hours.
+After that, the NFT marketplace supports listings, bids, and secondary market
+actions. The product also has an NFT bounty campaign available for a limited
+time. The service controls its award and eligible item rules and displays them
+in the live interface.
 
 ## Testnet boundary
 
 Testnet ownership, bids, sales, points, and ANUL balances are recorded in the
 Folester application. This public repository contains no NFT minting program
 or custody contract. Users should not interpret an application record as
-on-chain ownership of a mainnet NFT.
+ownership of an NFT on mainnet.
 
 ## Tactical launches
 

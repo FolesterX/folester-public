@@ -8,7 +8,7 @@ it is not a delivery guarantee.
 - Frames token launch, discovery, trading, and community activity in the
   Frames testnet.
 - TokenFT concept: a unique collectible associated with a Frame, initial
-  bidding, and subsequent NFT-market activity.
+  bidding, and later NFT market activity.
 - Folester Markets: simulated BTC, ETH, SOL, and BNB trading concepts using
   external market data.
 - Community participation through points, missions, check-ins, referrals, and
@@ -16,7 +16,7 @@ it is not a delivery guarantee.
 
 ## Ongoing priorities
 
-- Improve market-data correctness, freshness visibility, and outage behavior.
+- Improve market data correctness, freshness visibility, and outage behavior.
 - Improve position accounting, margin/risk handling, TP/SL behavior, and audit
   records in the private service.
 - Continue integrating Frames and TokenFT experiences.
@@ -26,5 +26,5 @@ it is not a delivery guarantee.
 
 ## Mainnet boundary
 
-Mainnet trading, real-money derivatives, and on-chain NFT issuance are separate
-product and security decisions. They are not implied by this testnet roadmap.
+Mainnet trading, derivatives using real money, and NFT issuance on chain are
+separate product and security decisions. They are not implied by this roadmap.

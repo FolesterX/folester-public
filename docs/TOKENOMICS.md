@@ -19,7 +19,7 @@ The project has described the following allocation plan for its token launch:
 | Liquidity maintenance | 2% |
 
 These percentages are project-provided information, not verified by this
-repository or an on-chain program. Confirm current launch venue terms, lock
+repository or a blockchain program. Confirm current launch venue terms, lock
 proofs, and final allocation before relying on them. This repository does not
 promise token value, exchange listings, returns, or a particular distribution
 date.

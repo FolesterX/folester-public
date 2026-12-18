@@ -1,8 +1,8 @@
 # Community, points, and airdrop
 
-Folester's community layer includes leaderboards, daily check-ins, missions,
-gated direct referrals, and points campaigns. These are application features;
-the authoritative records and anti-abuse checks stay on the private service.
+Folester's community layer includes leaderboards, daily check ins, missions,
+direct referrals, and points campaigns. The private service keeps the records
+and handles abuse prevention.
 
 ## Points and missions
 
@@ -14,18 +14,17 @@ points does not by itself guarantee a token allocation.
 
 ## Referrals and tasks
 
-Referral access is invitation/code-gated. Reward tasks may require evidence
-submission and project-team review. Any cash-denominated task reward remains
-subject to the task terms and review outcome; this repository does not promise
-payment or contain the private approval workflow.
+Referral access requires an invitation code. Reward tasks may require evidence
+and team review. Cash rewards depend on task terms and review. This repository
+does not promise payment or include the private approval workflow.
 
 ## Airdrop registration
 
-The current registration flow is wallet-based and uses Solana USDC. The public
+The current registration flow uses a connected wallet and Solana USDC. The public
 site displays the fee, eligibility, and closing date. The currently announced
-terms are a one-time 0.95 USDC registration payment on Solana, eligibility
+terms are a single 0.95 USDC registration payment on Solana, eligibility
 after at least one recorded Frames action, and a closing time of 30 December
-2026 at 12:00 UTC. These are time-sensitive project terms; verify the live
+2026 at 12:00 UTC. These terms can change, so verify the live
 registration page before relying on them. Use only the official page for
 payment instructions. This repository does not publish the receiving wallet,
 payment verifier, eligibility implementation, or personal registration

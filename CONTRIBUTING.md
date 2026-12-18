@@ -28,4 +28,4 @@ By intentionally submitting a contribution for inclusion, you agree that it
 is licensed under the repository's Apache-2.0 license, unless a separate
 written agreement applies. A CLA or DCO has not been adopted yet; the project
 maintainers should establish a contribution policy before accepting material
-third-party code.
+code from other projects.

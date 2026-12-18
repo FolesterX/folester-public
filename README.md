@@ -1,106 +1,91 @@
 # Folester
 
-Folester is a Solana ecosystem project for creating community-led token markets
-and exploring simulated digital-asset trading. Its product has two connected
-areas: **Frames**, where communities launch and trade image-led token assets,
-and **Markets**, a paper-trading terminal for crypto market scenarios.
+Folester is a Solana ecosystem for markets where creators launch tokens,
+communities trade collectibles, and users practice simulated crypto trading.
 
-**Project:** [folester.xyz](https://folester.xyz)  
-**Public code in this repository:** a dependency-free API client and public
-product, architecture, security, and roadmap documentation.  
-**Private by design:** production services, authentication, execution and risk
-rules, user records, reward administration, and infrastructure configuration.
+**Project:** [folester.xyz](https://folester.xyz)
 
-## Why Folester
+This public repository contains product and architecture documentation and a
+small API client. The production app, its trading rules, user records,
+authentication, and infrastructure remain private.
 
-New crypto users often encounter markets as disconnected charts and trading
-tools. Folester combines creator-led token launches, community discovery,
-collectible ownership, participation tasks, and a simulated multi-asset market
-in one product. The testnet lets users explore trading mechanics using
-application-managed ANUL balances without representing those balances as
-Solana tokens or real-money collateral.
+## Product
 
-## Product map
+| Area | What it does |
+| --- | --- |
+| Frames | Creators launch tokens built around community artwork. Users can discover and trade them on the testnet. |
+| TokenFTs | Each Frame has a related collectible, with an initial auction and later marketplace trading. |
+| Markets | Users practice simulated long and short trades using BTC, ETH, SOL, and BNB reference prices. |
+| Community | Points, missions, daily check-ins, referrals, and leaderboards support participation. |
+| ANUL | The testnet denomination. Testnet balances are app records, not Solana tokens or real collateral. |
 
-| Area | What users do | Important boundary |
-| --- | --- | --- |
-| Frames | Launch, discover, and trade community tokens called Frames | Testnet balances and trades are application records. |
-| TokenFTs | Explore the NFT layer associated with Frames, including auctions and secondary-market actions | Testnet NFT records are not proof of a mainnet NFT mint. |
-| Folester Markets | Explore BTC, ETH, SOL, and BNB price markets with simulated long/short positions | Simulated trading only; no real-money derivatives execution. |
-| Community | Participate in points, missions, check-ins, referrals, and leaderboards | Campaign rules and reward decisions are administered by the service. |
-| $ANUL | Ecosystem token concept and testnet denomination | Testnet ANUL is not a real token balance and has no assumed monetary value. |
+Frames and Markets testnet balances, trades, and collectible ownership are
+managed in the app. They do not represent mainnet assets. Markets does not
+execute derivative trades with real funds.
 
-Read [the product overview](docs/PRODUCT.md), [Frames](docs/FRAMES.md),
-[Markets](docs/MARKETS.md), [tokenomics](docs/TOKENOMICS.md), and the
-[grant summary](docs/GRANT-SUMMARY.md). For a fuller funding narrative, see
-the [grant application brief](docs/GRANT-APPLICATION.md), [demo guide](docs/DEMO-GUIDE.md),
-and [evidence checklist](docs/GRANT-EVIDENCE.md).
-
-## How it fits together
+## Architecture
 
 ```mermaid
 flowchart LR
   U[User] --> W[Wallet connection]
-  W --> F[Frames application]
-  W --> M[Markets interface]
+  W --> F[Frames]
+  W --> M[Markets]
   F --> S[Folester service]
   M --> S
-  S --> L[(Application ledger and records)]
-  S --> P[External market data provider]
-  W -. selected wallet and Solana actions .-> C[Solana network]
+  S --> L[(App records)]
+  S --> P[Market data]
+  W -. selected wallet actions .-> C[Solana]
 ```
 
-The application service is authoritative for testnet balances, simulated
-trades, participation records, and campaign state. The public API client in
-[`packages/api-client`](packages/api-client/) provides HTTP helpers; it does
-not reimplement those service rules.
+The Folester service manages testnet balances, trades, and
+community records. Markets uses CoinGecko price data. Selected wallet flows
+use Solana. Source reviewed for this release also contains a Devnet receipt
+path for settlement digests. It is an audit reference, not trade settlement.
 
-## Technical overview
+The public client in [`packages/api-client`](packages/api-client/) provides
+HTTP helpers and examples. It does not implement the private trading engine,
+accounting, authentication, or risk rules. Live API access depends on service
+authentication and origin settings.
 
-- Web interface: Next.js App Router, React, and TypeScript.
-- Service: server-side application APIs with an application database.
-- Market data: CoinGecko REST and WebSocket market-data interfaces are used
-  by the private Markets service. The API key is never part of this repository.
-- Solana: wallet connection is used for user identity and selected Solana
-  flows. Simulated Markets positions and Frames testnet balances are not
-  settled on Solana.
-- Public client: plain JavaScript with TypeScript declarations and no runtime
-  dependencies.
+## Grant materials
 
-For a high-level design and explicit scope boundaries, see
-[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+- [Grant summary](docs/GRANT-SUMMARY.md)
+- [Grant application brief](docs/GRANT-APPLICATION.md)
+- [Demo guide](docs/DEMO-GUIDE.md)
+- [Evidence checklist](docs/GRANT-EVIDENCE.md)
+- [Product overview](docs/PRODUCT.md)
+- [Frames](docs/FRAMES.md)
+- [Markets](docs/MARKETS.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Tokenomics](docs/TOKENOMICS.md)
 
-## Run the public client checks
+## Public client
 
-Requirements: Node.js 18 or newer. No dependency installation is needed.
+Requirements: Node.js 18 or newer. No install step is required.
 
 ```sh
 npm test
 npm run check
 ```
 
-See [`packages/api-client/README.md`](packages/api-client/README.md) for client
-examples. Live access depends on an API deployment, its authentication policy,
-and the caller's origin; mock tests do not imply live service access.
+See [`packages/api-client/README.md`](packages/api-client/README.md) for
+examples. The client uses mocked tests. Those tests do not prove that a live
+deployment is available.
 
-## Status and claims
+## Status and security
 
-Folester is an evolving product. This repository deliberately separates
-verified architectural facts from planned or campaign-specific items. Check
-the live product and current official announcements for the latest feature
-availability, dates, and eligibility. This repository makes no promise of
-token value, exchange listing, investment return, or future reward.
+Check the live product and current announcements for feature availability and
+campaign dates. This repository makes no promise about token value, exchange
+listings, investment returns, or rewards.
 
-## Security and licensing
-
-Do not commit API credentials, private keys, wallet seed phrases, user data,
-database files, logs, or production infrastructure details. See
-[`SECURITY.md`](SECURITY.md) and [`.env.example`](.env.example). Original
-content here is offered under Apache-2.0; see [`LICENSE`](LICENSE) and
-[`NOTICE`](NOTICE). Trademarks and third-party marks remain with their owners.
+Do not commit API keys, private keys, wallet phrases, user data, database files,
+logs, or production infrastructure details. See [`SECURITY.md`](SECURITY.md),
+[`.env.example`](.env.example), [`LICENSE`](LICENSE), and [`NOTICE`](NOTICE).
+The project name and third party marks remain with their owners.
 
 ## Contributing
 
 Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening an issue or pull
-request. Contributions to this repository do not grant access to Folester's
-private production systems.
+request. This public repository does not grant access to private production
+systems.

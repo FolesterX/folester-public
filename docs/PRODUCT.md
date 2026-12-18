@@ -2,25 +2,25 @@
 
 ## Mission
 
-Folester brings creator-led token discovery and simulated digital-asset
-markets into one community-oriented Solana ecosystem. Users can create a
+Folester brings token discovery and simulated digital asset markets into one
+Solana ecosystem. Users can create a
 Frame, find markets, explore the associated collectible layer, and participate
 in community programs.
 
 ## Frames
 
-Frames are image-led community tokens. A creator supplies a name, artwork, and
-project details; users can discover Frames and trade them in the Frames
+Frames are community tokens built around artwork. A creator supplies a name,
+artwork, and project details. Users can discover Frames and trade them in the Frames
 testnet. Price and activity are driven by the service's testnet market logic.
-Testnet balances and trades are application-managed records, not transfers of
+The app records testnet balances and trades. They are not transfers of
 real ANUL tokens on Solana.
 
 ## TokenFTs and the NFT market
 
-The product design associates a one-of-one collectible with a Frame. The
-Frames experience includes an initial bidding period and later NFT-market
+The product design associates a unique collectible with a Frame. The
+Frames experience includes an initial bidding period and later NFT market
 actions such as listing, bidding, and secondary trading. In the testnet, the
-application records ownership and activity off-chain. This repository does
+application records ownership and activity off chain. This repository does
 not include a minting program and does not claim that testnet records are
 mainnet NFTs.
 
@@ -28,9 +28,9 @@ mainnet NFTs.
 
 Markets is a simulated trading experience for BTC, ETH, SOL, and BNB reference
 prices. Users can explore long and short positions, leverage, margin, entry
-price, position size, profit and loss, take-profit/stop-loss controls, and
+price, position size, profit and loss, take profit and stop loss controls, and
 liquidation concepts. The application service maintains simulated positions
-and account state. It is not a real-money derivatives venue.
+and account state. It is not a derivatives venue using real money.
 
 The private service integrates CoinGecko market data. That data feed supplies
 prices; it is not itself the Folester trading engine or a guarantee of a
@@ -39,8 +39,8 @@ own risk policy.
 
 ## Participation
 
-Leaderboards, points, missions, check-ins, and referrals are community
-participation features. Their eligibility, scoring, anti-abuse controls, and
+Leaderboards, points, missions, daily check-in activity, and referrals are community
+participation features. Their eligibility, scoring, abuse prevention, and
 reward review are enforced by private services and can change by campaign.
 Points are not represented as a guaranteed token allocation.
 

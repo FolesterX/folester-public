@@ -1,6 +1,6 @@
 # API usage
 
-`FolesterClient` targets a Folester-compatible HTTP API. The route names below
+`FolesterClient` targets the Folester HTTP API. The route names below
 were observed in the current application source; response shapes may evolve.
 The server remains authoritative and can return authorization, throttling,
 unavailable, or validation errors.
@@ -33,4 +33,5 @@ Current production routes are designed for the Folester application's own
 origin and wallet session. A separate website cannot assume cookies or CORS
 will work. Configure and review origin allowlists, cookie policy, CSRF
 protections, rate limiting, and authentication on the service before using a
-cross-origin deployment. Do not solve CORS by exposing secrets in the browser.
+deployment from another site's origin. Do not solve CORS by exposing secrets
+in the browser.

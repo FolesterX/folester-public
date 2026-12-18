@@ -14,13 +14,13 @@ yet been confirmed. Until one is published, contact Folester through a
 verified official channel and ask for a private disclosure route. Never send a
 seed phrase or private key.
 
-No response-time commitment is made until the maintainers publish a formal
+No response time commitment is made until the maintainers publish a formal
 security contact and incident process.
 
 ## Client precautions
 
 - Treat API responses as untrusted and validate them before rendering.
 - Never put privileged credentials in frontend code.
-- Use HTTPS and configure origin, session, CSRF, and rate-limit policies on the
-  API service before enabling cross-origin clients.
+- Use HTTPS and configure origin, session, CSRF, and rate limits on the API
+  service before enabling clients from other origins.
 - The service, not the client, must authorize actions and maintain balances.

@@ -1,6 +1,6 @@
 # Architecture and public/private boundary
 
-## High-level design
+## Architecture overview
 
 ```mermaid
 flowchart TB
@@ -25,19 +25,19 @@ community features. The production tree also contains multiple deployment and
 database adapters; this public repository intentionally does not prescribe
 which infrastructure path is active.
 
-The Markets code uses a server-side engine and CoinGecko REST/WebSocket market
-data integration. Source also contains a Solana Devnet receipt worker that
-publishes and verifies a digest for closed-position settlement records. Market
-execution and account balances remain off-chain; the receipt is an audit
-reference, not asset settlement. The public release does not publish the
+The Markets code uses a server engine and CoinGecko REST/WebSocket market data.
+Source also contains a Solana Devnet receipt worker that publishes and verifies
+a digest for closed position settlement records. Market execution and account
+balances remain off chain. The receipt is an audit reference, not asset
+settlement. The public release does not publish the
 engine, receipt signer configuration, deployment configuration, or provider
 key.
 
 ## Data and trust boundaries
 
-- Wallet connection does not make testnet data on-chain.
+- Wallet connection does not put testnet data on chain.
 - Frames balances, simulated trades, Markets accounts, and testnet NFT state
-  are application-managed records.
+  are records kept in the application.
 - The server must authenticate wallets, authorize actions, and validate every
   state change.
 - External quotes must be checked for freshness and validity before risk or
@@ -47,8 +47,8 @@ key.
 ## What this repository contains
 
 - Product and technical overview documents.
-- A small dependency-free HTTP API client and type declarations.
-- Mock-based tests and examples.
+- A small HTTP API client with type declarations and no dependencies.
+- Tests with mocks and examples.
 
 ## What remains private
 
@@ -56,6 +56,6 @@ key.
 - Market execution, PnL, liquidation, and risk policy.
 - Wallet authentication implementation and admin controls.
 - Database schema/data, migrations, backups, logs, and private user records.
-- Reward, eligibility, anti-abuse, payout, and registration verification.
+- Reward, eligibility, abuse prevention, payout, and registration verification.
 - Provider credentials, Oracle/Cloudflare configuration, deployment scripts,
   internal network identifiers, and uncleared brand/media assets.
