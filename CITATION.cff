@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite Folester when referencing this project."
+title: "Folester"
+authors:
+  - name: "Folester"
+url: "https://folester.xyz"
+license: Apache-2.0

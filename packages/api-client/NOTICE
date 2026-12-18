@@ -1,0 +1,7 @@
+Folester API Client
+Copyright 2026 Folester
+
+This project is a separately prepared client library and API contract guide.
+It does not include the Folester production backend, trading engine, private
+infrastructure, or production assets. Third-party product names are used only
+to identify API resources and remain the property of their respective owners.

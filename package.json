@@ -1,0 +1,12 @@
+{
+  "name": "folester-public-project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public project overview and API client for Folester Frames and Markets.",
+  "engines": { "node": ">=18" },
+  "workspaces": ["packages/api-client"],
+  "scripts": {
+    "test": "npm test --prefix packages/api-client",
+    "check": "npm run check --prefix packages/api-client"
+  }
+}

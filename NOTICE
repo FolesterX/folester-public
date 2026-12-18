@@ -1,0 +1,8 @@
+Folester Public Project
+Copyright 2026 Folester
+
+This repository contains product documentation and a separately prepared
+public API client. It does not include Folester's production backend, trading
+engine, private infrastructure, or production assets. Third-party product
+names are used only to identify product concepts or API resources and remain
+the property of their respective owners.

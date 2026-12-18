@@ -1,0 +1,16 @@
+{
+  "name": "@folester/api-client",
+  "version": "0.1.0",
+  "description": "A small JavaScript client for the public Folester Frames and Markets API.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=18" },
+  "files": ["src", "docs", "examples", "test", "LICENSE", "NOTICE", "README.md"],
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "import": "./src/index.js" }
+  },
+  "scripts": {
+    "check": "node --check src/index.js && node --check test/client.test.mjs && node --check examples/frames-feed.mjs && node --check examples/markets-leaderboard.mjs",
+    "test": "node --test"
+  }
+}
