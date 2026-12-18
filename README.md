@@ -32,7 +32,9 @@ Solana tokens or real-money collateral.
 
 Read [the product overview](docs/PRODUCT.md), [Frames](docs/FRAMES.md),
 [Markets](docs/MARKETS.md), [tokenomics](docs/TOKENOMICS.md), and the
-[grant summary](docs/GRANT-SUMMARY.md).
+[grant summary](docs/GRANT-SUMMARY.md). For a fuller funding narrative, see
+the [grant application brief](docs/GRANT-APPLICATION.md), [demo guide](docs/DEMO-GUIDE.md),
+and [evidence checklist](docs/GRANT-EVIDENCE.md).
 
 ## How it fits together
 

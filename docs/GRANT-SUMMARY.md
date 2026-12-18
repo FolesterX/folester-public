@@ -1,5 +1,10 @@
 # Folester grant summary
 
+For the detailed funding narrative, proposed delivery phases, and suggested
+success measures, see [`GRANT-APPLICATION.md`](GRANT-APPLICATION.md). The
+[`DEMO-GUIDE.md`](DEMO-GUIDE.md) and [`GRANT-EVIDENCE.md`](GRANT-EVIDENCE.md)
+help prepare a current, privacy-reviewed demonstration and supporting evidence.
+
 ## Project
 
 Folester is building an integrated ecosystem for creator-led community token
@@ -44,3 +49,7 @@ on-chain settlement for simulated trades, a mainnet NFT mint where none exists,
 guaranteed token value, or unconfirmed exchange listings. Add verified
 adoption, transaction, and test metrics only with dated evidence and privacy
 review.
+
+This summary is project documentation, not an independent audit, legal
+opinion, grant award, or guarantee of delivery. Confirm the live product state
+and all program-specific requirements on the date of submission.
